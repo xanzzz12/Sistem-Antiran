@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+env/
+.venv/
+
+# Build and distribution
+build/
+dist/
+*.spec
+
+# Data & PDF (kalo lu gamau upload data nasabah/tiket)
+tickets/
+# data_antrian.xlsx  <-- Hapus tanda pagar kalo gamau data excel lu diintip orang
